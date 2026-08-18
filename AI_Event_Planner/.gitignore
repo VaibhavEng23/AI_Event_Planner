@@ -1,0 +1,9 @@
+# Environment variables (contains your real API key)
+.env
+
+# Saved event/participant data (contains real personal info once run)
+data.json
+
+# Python cache
+__pycache__/
+*.pyc
